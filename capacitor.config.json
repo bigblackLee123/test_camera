@@ -1,0 +1,10 @@
+{
+  "appId": "com.DongLiang.HybridCameraApp2024",
+  "appName": "HybridCameraApp",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "always"
+  }
+}
+
